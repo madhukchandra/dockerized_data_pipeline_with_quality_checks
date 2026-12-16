@@ -1,0 +1,36 @@
+
+DROP TABLE IF EXISTS public.tblnorthwind;
+
+CREATE TABLE public.tblnorthwind (
+    "orderID" TEXT,
+    "customerID" TEXT,
+    "employeeID" TEXT,
+    "orderDate" TEXT,
+    "requiredDate" TEXT,
+    "shippedDate" TEXT,
+    "shipVia" TEXT,
+    "Freight" TEXT,
+    "productID" TEXT,
+    "unitPrice" TEXT,
+    "quantity" TEXT,
+    "discount" TEXT,
+    "companyName" TEXT,
+    "contactName" TEXT,
+    "contactTitle" TEXT,
+    "employees.lastName" TEXT,
+    "employees.firstName" TEXT,
+    "employees.title" TEXT,
+    "productName" TEXT,
+    "supplierID" TEXT,
+    "categoryID" TEXT,
+    "quantityPerUnit" TEXT,
+    "unitPrice.1" TEXT,
+    "unitsInStock" TEXT,
+    "unitsOnOrder" TEXT,
+    "reorderLevel" TEXT,
+    "discontinued" TEXT,
+    "categoryName" TEXT,
+    "suppliers.companyName" TEXT,
+    "suppliers.contactName" TEXT,
+    "suppliers.contactTitle" TEXT
+);
